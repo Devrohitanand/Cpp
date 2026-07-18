@@ -1,4 +1,4 @@
-#include<iostream>
+#include <iostream>
 using namespace std;
 int main (){
     int teaLeaves = 50;
@@ -6,7 +6,6 @@ int main (){
     double priceOfTea = 299.9989898;
     char teaGrade = 'A';
     bool isTeaReady = false;
-    
-
+    cout << isTeaReady << endl;
     return 0;
 }
