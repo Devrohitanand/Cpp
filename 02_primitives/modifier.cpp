@@ -8,7 +8,7 @@ int main (){
 
     short teaSample = 25;
 
-    cout << largeTeaStorage << endl;
+    cout << teaSample << endl;
 
 
 
