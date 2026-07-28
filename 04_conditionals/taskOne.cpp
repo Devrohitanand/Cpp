@@ -6,8 +6,7 @@ if the user types "Green Tea" the program should confirm their order.
 */
 
 #include<iostream>
-#include<string.h>
-#include <string>
+#include<string>
 using namespace std;
 int main(){
     string teaOrder;
