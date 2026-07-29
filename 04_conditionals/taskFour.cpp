@@ -24,17 +24,17 @@ int main (){
 
         case 2:
         teaPrice = 3.99;
-        cout << "You selected Lemon Tea. Price :$ " << teaPrice << endl;
+        cout << "You selected Ginger Tea. Price :$ " << teaPrice << endl;
         break;
 
         case 3:
         teaPrice = 5.99;
-        cout << "You selected Lemon Tea. Price :$ " << teaPrice << endl;
+        cout << "You selected Black Tea. Price :$ " << teaPrice << endl;
         break;
 
         case 4:
         teaPrice = 4.99;
-        cout << "You selected Lemon Tea. Price :$ " << teaPrice << endl;
+        cout << "You selected Green Tea. Price :$ " << teaPrice << endl;
         break;
 
         default:
